@@ -17,7 +17,8 @@ Ciljevi su definirani odvojeno za svaku fazu izrade kako bi se svaka faza detalj
 * U slučaju podcijene izrade dijela projekta trebaju se ponovno ocijeniti vremenski rokovi te odrediti novi.
 
 ### 2.1.1. Faza istraživanja i planiranja
-
+> Ova faza se sastoji od ciljeva koji su manje specifični i fokus je na izradi kvalitetnije infrastrukture za efikasniji rad u sljedećim fazama. Tu je pojava brainstorm-a češća nego u kasnijim i manje je usmjereno na detalje jer je glavni cilj tok ideja. Glavni ciljevi:
+*  
 ### 2.1.2. Faza dizajna
 
 ### 2.1.3. Faza razvoja i testiranja
