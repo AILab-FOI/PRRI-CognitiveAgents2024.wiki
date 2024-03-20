@@ -89,7 +89,7 @@ _(Odredite podjelu uloga: Odredite tko će biti zadužen za svaki radni paket i 
 Uloge su podijeljene na voditelje, dizajneri, pisci, backend developer-i, cognitive agents developer-i. Dizajneri su zaduženi za animaciju, izradu likova, level-a, pozadina, korisničkoga sučelja. Pisci su zaduženi za osmišljavanje priče te dijaloga. Backend developer-i su zaduženi za funkcionalnosti koje se odnose na korisnikovu stranu. Cognitive agents developer-i su zaduženi za funkcionalnosti koje se odnose na kognitivne agente.
 
 * Članovi po odjelima
-* 
+
 > Voditelji: Jakov Kadić
 > Dizajneri: 
 > Pisci: 
