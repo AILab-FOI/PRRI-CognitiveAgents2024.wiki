@@ -174,7 +174,7 @@ Uloge su podijeljene na voditelje, dizajneri, pisci, backend developeri, cogniti
 
 * Voditelji: Jakov Kadić, Sandra Sačarić
 * Dizajneri: Luka Pošta, Jana Jambrešić
-* Pisci: 
+* Pisci: Sonja Kolarić
 * Backend developeri:
 * Cognitive agents developeri:
 
@@ -205,6 +205,7 @@ _(Identificirajte rizike: Identificirajte potencijalne rizike koji bi mogli utje
 
 ## 5.5. Kontingencijski planovi:
 - Organizirati redovite sastanke tima radi praćenja napretka i rješavanja eventualnih problema.
+- Osigurati vrijeme za istraživanje i testiranje različitih tehnologija za implementaciju kognitivnih agenata prije nego što se započne s glavnim razvojem.
 - Praćenje vremenskog rasporeda i prilagodba plana ako se pojave kašnjenja.
 - Diversifikacija izvora za asset-e kako bi se osigurala dostupnost potrebnih resursa.
 - Jasan kanal komunikacije unutar tima i s mentorom kako bi se izbjegli nesporazumi.
