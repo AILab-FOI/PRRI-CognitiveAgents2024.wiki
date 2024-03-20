@@ -105,29 +105,29 @@ Ciljevi su definirani odvojeno za svaku fazu izrade kako bi se svaka faza detalj
 ## 2.2. Uvjeti prihvaćanja
 _Odredite kriterije za prihvaćanje projekta: Odredite kriterije za prihvaćanje projekta kao uspješnog - pod kojim uvjetima će se moći procijeniti da je projekt zadovoljio ciljeve? Ovo uključuje testiranje i procjenu softvera i dokumentacije prema zadanim kriterijima kako bi se osigurala kvaliteta i uspješnost projekta.)_
 
-Uvjeti prihvaćanja projekta uglavnom će u fokus stavljati stanje kognitivnih agenata te mogućnost da igrač dođe do kraja igre, odnosno implementirani mogući završeci igre. 
+Uvjeti prihvaćanja projekta uglavnom će u fokus stavljati stanje kognitivnih agenata te mogućnost da igrač dođe do kraja igre, odnosno moguće završetke igre. 
 
 **1. Narativni Sadržaj:**
-* Sveobuhvatan i Kohenzivan Narativ: Glavna priča mora biti cjelovita, logična i povezana. Nema praznih ili nejasnih dijelova priče.
-* Alternativni Završetci: Igra mora sadržavati najmanje dva alternativna završetka koji se razlikuju ovisno o odlukama igrača tijekom igre.
-* Dubina Karaktera: Likovi moraju imati dovoljno dubine i različitosti kako bi mogli imati emocionalni učinak na igrača. Njihova motivacija i ponašanje moraju biti uvjerljivi i dosljedni.
+* Sveobuhvatan i kohenzivan narativ: Glavna priča mora biti cjelovita, logična i povezana. Nema praznih ili nejasnih dijelova priče.
+* Alternativni završetci: Igra mora sadržavati najmanje dva alternativna završetka koji se razlikuju ovisno o odlukama igrača tijekom igre.
+* Dubina karaktera: Likovi moraju imati dovoljno dubine i različitosti kako bi mogli imati emocionalni učinak na igrača i kako bi se mogla jasno odrediti razlika između dvaju agenata. Njihove motivacije i ponašanje moraju biti uvjerljivi i dosljedni.
 
 **2. Grafičko Sučelje:**
-* Kompletan Dizajn: Likovi, pozadine, animacije i ostali vizualni elementi igre moraju biti dovršeni.
+* Kompletan dizajn: Likovi, pozadine, animacije i ostali vizualni elementi igre moraju biti dovršeni.
 * Sučelje: Mora biti čisto i intuitivno za korištenje.
 
 **3. Tehnološka Implementacija:**
-* Funkcionalni Kognitivni Agenti: Kognitivni agenti moraju biti implementirani na način da mogu pravilno interpretirati igračeve akcije i pružati odgovarajuće reakcije i dijaloge. Moraju biti u stanju interpretirati akcije igrača te pružati relevantne i smislene odgovore. To uključuje uspješno vođenje dijaloga s igračem, davanje odgovarajućih informacija i reakcija na situacije unutar igre. Kognitivni agenti moraju biti sposobni prilagoditi se različitim situacijama i promjenama u igri te pokazati dinamično ponašanje ovisno o razvoju priče i akcijama igrača. To uključuje prepoznavanje ključnih trenutaka, razvoj odnosa s igračem te adekvatne reakcije na događaje unutar igre.
+* Funkcionalni kognitivni agenti i likovi: Trebaju se implementirati barem dva kognitivna agenta. Kognitivni agenti moraju biti implementirani na način da mogu pravilno interpretirati igračeve akcije i pružati odgovarajuće reakcije i dijaloge. Moraju biti u stanju interpretirati akcije igrača te pružati relevantne i smislene odgovore. To uključuje uspješno vođenje dijaloga s igračem, davanje odgovarajućih informacija i reakcija na situacije unutar igre. Kognitivni agenti moraju biti sposobni prilagoditi se različitim situacijama i promjenama u igri te pokazati dinamično ponašanje ovisno o razvoju priče i akcijama igrača. To uključuje prepoznavanje ključnih trenutaka, razvoj odnosa s igračem te adekvatne reakcije na događaje unutar igre.
 * Stabilan Monogatari Engine: Igra mora raditi na Monogatari engine-u, bez ozbiljnih bugova ili problema s izvedbom.
 
 **4. Testiranje i Poboljšanje:**
-* Minimalan Broj Bugova: Broj otkrivenih bugova i nedostataka mora biti sveden na minimum. Bit će prihvaćeni samo oni bugovi koji ne utječu značajno na iskustvo igranja i mogu se lako popraviti.
+* Minimalan broj bugova: Broj otkrivenih bugova i nedostataka mora biti sveden na minimum. Bit će prihvaćeni samo oni bugovi koji ne utječu značajno na iskustvo igranja i mogu se lako popraviti.
 * Usklađenost s GDD-om: Funkcionalnosti igre moraju biti u skladu s onima koje su definirane u Game Design Documentu. Nema značajnih odstupanja ili izostavljanja ključnih značajki.
-* Pouzdanost i Stabilnost Agenata: Kognitivni agenti moraju biti testirani kako bi se osiguralo da rade pouzdano i stabilno u različitim scenarijima igre. Testiranje treba identificirati i riješiti sve moguće greške ili nekonzistentnosti u ponašanju agenata.
-* Interakcija Agenata s Različitim Profilima Igrača: Testiranje treba obuhvatiti interakciju kognitivnih agenata s različitim profilima igrača, kako bi se osiguralo da agenti uspješno komuniciraju i prilagođavaju se različitim stilovima igre i preferencijama igrača.
+* Pouzdanost i stabilnost agenata: Kognitivni agenti moraju biti testirani kako bi se osiguralo da rade pouzdano i stabilno u različitim scenarijima igre. Testiranje treba identificirati i riješiti sve moguće greške ili nekonzistentnosti u ponašanju agenata.
+* Interakcija agenata s različitim profilima igrača: Testiranje treba obuhvatiti interakciju kognitivnih agenata s različitim profilima igrača, kako bi se osiguralo da agenti uspješno komuniciraju i prilagođavaju se različitim stilovima igre i preferencijama igrača.
 
 **5. Dokumentacija i Objavljivanje:**
-* Potpuna Dokumentacija: Dokumentacija projekta mora biti potpuna i sadržavati sve relevantne informacije o procesu razvoja, upute za korisnike i tehničke detalje.
+* Potpuna dokumentacija: Dokumentacija projekta mora biti potpuna i sadržavati sve relevantne informacije o procesu razvoja, upute za korisnike i tehničke detalje.
 * Objavljivanje na GitHub-u: Konačna verzija igre, zajedno s dokumentacijom, mora biti objavljena na GitHub-u i _itch.io_ kako bi bila dostupna široj javnosti i omogućila daljnje praćenje i poboljšanje od strane zajednice.
 
 Svi ovi uvjeti zajedno će osigurati da finalni proizvod ispuni visoke standarde kvalitete, funkcionalnosti i korisničkog iskustva, te će biti spreman za objavljivanje i distribuciju korisnicima.
