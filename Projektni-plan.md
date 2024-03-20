@@ -1,12 +1,28 @@
 # 1. Uvod i opis projekta
 _(Opišite viziju: Što projekt treba uspostaviti, kakva je to platforma, tko su korisnici, koji je dizajn, od kojih se komponenti treba sastojati.)_
 
+Razvoj projekta je planiran kroz 4 faze izrade projekta: faza istraživanja i planiranja, faza dizajna, faza razvoja i testiranja, faza finalizacije.
+
 # 2. Ciljevi projekta i uvjeti prihvaćanja
 
 ## 2.1. Ciljevi projekta
 _(Definirajte ciljeve projekta: Potrebno je definirati ciljeve projekta i očekivane izlaze (isporuke). Ciljevi projekta trebaju biti jasni, mjerljivi i ostvarivi. Ciljevi mogu uključivati npr. razvoj platforme za razvoj igara do produkcijske razine spremne za upotrebu. Primjeri isporuka projekta mogu uključivati razvoj pojedinih komponenti platforme, dokumentaciju, dizajn i sl._
 
 _Planirajte objavu izlaza na GitHub-u: Izlaze (softver i dokumentaciju) potrebno je objaviti na GitHub-u kako bi bili dostupni svima i kako bi se mogli pratiti i pregledavati._
+
+Ciljevi su definirani odvojeno za svaku fazu izrade kako bi se svaka faza detaljnija mogla analizirati i kako bi se njen napredak mogao lakše pratiti. Osim ciljeva specifičnih za svaku fazu određeni su univerzalni ciljevi koji se prate neovisno u kojoj je fazi projekt i oni su:
+* Projekt treba biti gotov, testiran i prihvatljiv do roka predaje i prezentacije projekta.  
+* Svaki izrađen, gotov dio projekta treba biti jasno dokumentiran i razumljiv kako bi svaki član razumio njegovu ulogu.
+* Svaka nova ideja ili pothvat oko projekta treba biti dokumentirani odnosno jasno vidljiv svim članovima.
+* U slučaju podcijene izrade dijela projekta trebaju se ponovno ocijeniti vremenski rokovi te odrediti novi.
+
+### 2.1.1. Faza istraživanja i planiranja
+
+### 2.1.2. Faza dizajna
+
+### 2.1.3. Faza razvoja i testiranja
+
+### 2.1.4. Faza finalizacije
 
 ## 2.2. Uvjeti prihvaćanja
 _Odredite kriterije za prihvaćanje projekta: Odredite kriterije za prihvaćanje projekta kao uspješnog - pod kojim uvjetima će se moći procjeniti da je projekt zadovoljio ciljeve? Ovo uključuje testiranje i procjenu softvera i dokumentacije prema zadanim kriterijima kako bi se osigurala kvaliteta i uspješnost projekta.)_
