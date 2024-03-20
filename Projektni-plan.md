@@ -121,7 +121,7 @@ Uvjeti prihvaćanja projekta uglavnom će u fokus stavljati stanje kognitivnih a
 * Stabilan Monogatari Engine: Igra mora raditi na Monogatari engine-u, bez ozbiljnih bugova ili problema s izvedbom.
 
 **4. Testiranje i Poboljšanje:**
-* Minimalan broj bugova: Broj otkrivenih bugova i nedostataka mora biti sveden na minimum. Bit će prihvaćeni samo oni bugovi koji ne utječu značajno na iskustvo igranja i mogu se lako popraviti.
+* Bugovi: Broj otkrivenih bugova i nedostataka mora biti sveden na minimum. Bit će prihvaćeni oni bugovi koji ne utječu značajno na iskustvo igranja i mogu se lako popraviti.
 * Usklađenost s GDD-om: Funkcionalnosti igre moraju biti u skladu s onima koje su definirane u Game Design Documentu. Nema značajnih odstupanja ili izostavljanja ključnih značajki.
 * Pouzdanost i stabilnost agenata: Kognitivni agenti moraju biti testirani kako bi se osiguralo da rade pouzdano i stabilno u različitim scenarijima igre. Testiranje treba identificirati i riješiti sve moguće greške ili nekonzistentnosti u ponašanju agenata.
 * Interakcija agenata s različitim profilima igrača: Testiranje treba obuhvatiti interakciju kognitivnih agenata s različitim profilima igrača, kako bi se osiguralo da agenti uspješno komuniciraju i prilagođavaju se različitim stilovima igre i preferencijama igrača.
