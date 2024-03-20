@@ -91,7 +91,7 @@ Uloge su podijeljene na voditelje, dizajneri, pisci, backend developer-i, cognit
 > Članovi po odjelima
 
 * Voditelji: Jakov Kadić
-* Dizajneri: 
+* Dizajneri: Luka Pošta
 * Pisci: 
 * Backend developer-i:
 * Cognitive agents developer-i:
