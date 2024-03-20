@@ -206,7 +206,7 @@ _(Identificirajte rizike: Identificirajte potencijalne rizike koji bi mogli utje
 ## 5.5 Rizici vezani uz iskustvo korisnika
 - _Nezadovoljstvo korisnika s igrom_: Ukoliko kvaliteta finalne igre ne zadovoljava očekivanja korisnika, moguće je doći do loših recenzija i postepenog smanjivanje korištenja igre.
 
-## 5.5. Kontingencijski planovi:
+## 5.6. Kontingencijski planovi
 - Organizirati redovite sastanke tima radi praćenja napretka i rješavanja eventualnih problema.
 - Osigurati vrijeme za istraživanje i testiranje različitih tehnologija za implementaciju kognitivnih agenata prije nego što se započne s glavnim razvojem.
 - Praćenje vremenskog rasporeda i prilagodba plana ako se pojave kašnjenja.
