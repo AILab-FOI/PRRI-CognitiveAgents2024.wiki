@@ -1,7 +1,52 @@
 # 1. Uvod i opis projekta
 _(Opišite viziju: Što projekt treba uspostaviti, kakva je to platforma, tko su korisnici, koji je dizajn, od kojih se komponenti treba sastojati.)_
 
+Projekt "Cognitive Agents - Fantasy Adventure" predstavlja inovativnu vizualnu novelu koja koristi napredne tehnologije kognitivnih agenata kako bi pružila igračima jedinstveno iskustvo interaktivne fantazijske avanture. U ovom projektu, korisnici će biti uronjeni u svijet magije, pustolovina i izdaje, gdje će imati priliku upravljati protagonistom kroz izazovne zadatke i nepredvidljive situacije.
+
+**Vizija Projekta:**
+
+Vizija projekta je stvoriti naprednu vizualnu novelu koja će pružiti korisnicima iskustvo duboke interakcije i emocionalne povezanosti s likovima. Platforma će biti web aplikacija koja će omogućiti korisnicima pristup igri putem preglednika. Ciljana publika su mladi odrasli zaljubljeni u fantazijske svjetove i avanturističke priče.
+
+Dizajn igre će kombinirati klasične elemente fantasy žanra s inovativnim konceptima kognitivnih agenata, omogućavajući igračima da izgrade povjerenje s likovima, ali istovremeno budu oprezni zbog mogućnosti izdaje unutar njihovog tima. Kroz dinamičnu priču, igrači će imati priliku istražiti duboke teme povjerenja, odanosti i moralnih dilema.
+
+**Komponente Projekta:**
+* Narativni Sustav: Razvoj kompleksne priče s višestrukim završetcima koji ovise o odlukama igrača.
+
+* Grafičko Sučelje: Dizajniranje vizualnih elemenata igre, uključujući likove, pozadine i animacije.
+
+* Tehnološka Implementacija: Implementacija kognitivnih agenata kroz Python Chatterbot i integracija u Monogatari visual novel engine.
+
+* Testiranje i Poboljšanje: Provjera funkcionalnosti igre, rješavanje bugova i poboljšavanje korisničkog iskustva.
+
+* Dokumentacija i Objavljivanje: Dokumentiranje procesa razvoja igre te objavljivanje konačne verzije na GitHub-u radi transparentnosti i pristupa korisnicima.
+
+Ovim projektom cilja se stvoriti inovativno iskustvo koje će spojiti klasični šarm fantazijskih priča s modernim tehnološkim rješenjima, nudeći igračima duboku emocionalnu i intelektualnu angažiranost kroz interaktivnu pustolovinu punu izazova i iznenađenja.
+
 Razvoj projekta je planiran kroz 4 faze izrade projekta: faza istraživanja i planiranja, faza dizajna, faza razvoja i testiranja, faza finalizacije.
+
+**Faza Istraživanja i Planiranja:**
+* Analiza Tržišta i Publike: U ovoj fazi provodi se istraživanje ciljane publike igre i analiza tržišta kako bi se razumjele preferencije i potrebe korisnika. To će pomoći u definiranju tematike, stila i mehanika igre.
+
+* Definiranje Narativnog Sadržaja: Tim će definirati osnovni narativ igre, uključujući glavne likove, zaplet, okruženje i moguće završetke. Ova faza također uključuje razmatranje alternativnih putanja priče.
+
+* Istraživanje Tehnoloških Rješenja: Tim će istražiti različite tehnološke alate i platforme za razvoj vizualne novele s kognitivnim agentima. Ovdje će se donijeti odluke o alatima za implementaciju, kao što su Monogatari engine za vizualne novele i Python Chatterbot za kognitivne agente.
+
+**Faza Dizajna:**
+* Dizajn Karaktera i Okruženja: U ovoj fazi će se razviti dizajn likova, pozadina i ostalih vizualnih elemenata igre. To uključuje stvaranje konceptualnih crteža, animacija i grafičkih resursa.
+
+* Razvoj Game Design Documenta (GDD): Tim će izraditi detaljan dokument koji opisuje sve aspekte igre, uključujući mehanike igre, interakcije s likovima, narativne putanje i ciljeve projekta.
+
+**Faza Razvoja i Testiranja:**
+* Implementacija Kognitivnih Agenta: Programeri će započeti implementaciju kognitivnih agenata kroz Python Chatterbot. Ovo uključuje stvaranje dijaloga, odgovora na igračeve akcije i prilagodbu na promjene u interakciji.
+
+* Programiranje Igre: Razvojni tim će koristiti Monogatari engine za programiranje osnovnih mehanika igre, integraciju vizualnih elemenata i upravljanje narativnim tokom igre.
+
+* Testiranje Funkcionalnosti: Testeri će provesti testiranje funkcionalnosti igre kako bi identificirali bugove, greške ili nedostatke u implementaciji. Ovo uključuje testiranje dijaloga, interakcija s likovima i glatkoću gameplaya.
+
+**Faza Finalizacije:**
+* Poliranje: Tim će provesti posljednje prilagodbe i optimizacije kako bi osigurali glatko iskustvo igranja. To uključuje ispravke bugova, poboljšanje performansi i korekciju bilo kakvih nedostataka.
+
+* Dokumentacija i Objavljivanje: Nakon završetka igre, tim će izraditi dokumentaciju projekta koja će opisivati proces razvoja, upute za korisnike i ostale relevantne informacije. Konačno, igra će biti objavljena na GitHub-u kako bi bila dostupna javnosti.
 
 # 2. Ciljevi projekta i uvjeti prihvaćanja
 
