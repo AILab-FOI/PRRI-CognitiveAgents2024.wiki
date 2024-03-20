@@ -25,14 +25,14 @@ Ovim projektom cilja se stvoriti inovativno iskustvo koje će spojiti klasični 
 Razvoj projekta je planiran kroz 4 faze izrade projekta: faza istraživanja i planiranja, faza dizajna, faza razvoja i testiranja, faza finalizacije.
 
 **Faza Istraživanja i Planiranja:**
-* Analiza Tržišta i Publike: U ovoj fazi provodi se istraživanje ciljane publike igre i analiza tržišta kako bi se razumjele preferencije i potrebe korisnika. To će pomoći u definiranju tematike, stila i mehanika igre.
+* Analiza Publike: U ovoj fazi provodi se istraživanje ciljane publike igre i kako bi se razumjele preferencije i potrebe korisnika. To će pomoći u definiranju tematike, stila i mehanika igre.
 
 * Definiranje Narativnog Sadržaja: Tim će definirati osnovni narativ igre, uključujući glavne likove, zaplet, okruženje i moguće završetke. Ova faza također uključuje razmatranje alternativnih putanja priče.
 
 * Istraživanje Tehnoloških Rješenja: Tim će istražiti različite tehnološke alate i platforme za razvoj vizualne novele s kognitivnim agentima. Ovdje će se donijeti odluke o alatima za implementaciju, kao što su Monogatari engine za vizualne novele i Python Chatterbot za kognitivne agente.
 
 **Faza Dizajna:**
-* Dizajn Karaktera i Okruženja: U ovoj fazi će se razviti dizajn likova, pozadina i ostalih vizualnih elemenata igre. To uključuje stvaranje konceptualnih crteža, animacija i grafičkih resursa.
+* Dizajn Karaktera i Okruženja: U ovoj fazi će se razviti dizajn likova, pozadina i ostalih vizualnih elemenata igre. To uključuje stvaranje konceptualnih crteža, animacija i grafičkih resursa. Kako bi se moglo krenuti s fazom razvoja, ujedno i najzahtjevnijom fazom, crteži i animacije bit će obrađene "ugrubo"
 
 * Razvoj Game Design Documenta (GDD): Tim će izraditi detaljan dokument koji opisuje sve aspekte igre, uključujući mehanike igre, interakcije s likovima, narativne putanje i ciljeve projekta.
 
