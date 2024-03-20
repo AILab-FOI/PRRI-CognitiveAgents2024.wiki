@@ -21,6 +21,18 @@ _Odredite trajanje i prioritet: Odredite koliko dugo će trajati svaki radni pak
 ## 3.2. Ganttov dijagram
 _Izradite Ganttov dijagram: Izradite Ganttov dijagram koji prikazuje raspored i trajanje svakog radnog paketa te kada će se radni paketi preklapati. Ukupno trajanje projekta je 15 tjedana. Ganttov dijagram pomoći će vam u planiranju i praćenju napretka projekta.)_
 
+Gantogram, poznat i kao Ganttov dijagram je vrsta vizualnog rasporeda koji se koristi u
+projekt menadžmentu. Gantogram je ustvari grafički prikaz vremenskog tijeka aktivnosti u
+projektu. Na vodoravnoj osi prikazano je vrijeme, dok su na okomitoj osi prikazane različite
+aktivnosti ili zadaci koji se moraju obaviti. Svaka aktivnost prikazana je trakom koja predstavlja
+njezino trajanje. Prikazuje se i međuovisnost između aktivnosti, odnosno redoslijed u kojem se
+trebaju izvršavati. Gantogram predstavlja odličan primjer za prikaz akcijskog plana jer omogućava
+vizualizaciju vremenskog tijeka, lakše planiranje i upravljanje resursima te kontrolu izvođenja
+aktivnosti, na način da omogućuje praćenje stvarnog napretka u usporedbi s planom, što
+pomaže u pravovremenom prepoznavanju problema i prilagodbi plana. Na slijedećoj slici je
+prikazan vremenski raspored aktivnosti potrebne za izradu zadanog rješenja.
+
+
 # 4. Odgovornosti
 
 ## 4.1. Podjela uloga
