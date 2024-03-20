@@ -34,6 +34,8 @@ Razvoj projekta je planiran kroz 4 faze izrade projekta: faza istraživanja i pl
 **Faza Dizajna:**
 * Dizajn karaktera i okruženja: U ovoj fazi će se razviti dizajn likova, pozadina i ostalih vizualnih elemenata igre. To uključuje stvaranje konceptualnih crteža, animacija i grafičkih resursa. Kako bi se moglo krenuti s fazom razvoja, ujedno i najzahtjevnijom fazom, crteži i animacije bit će obrađene ugrubo.
 
+* Sučelje: Napravit će se osnovno sučelje koje će pomoći pri testiranju funkcionalnosti igre. 
+
 * Razvoj Game Design Documenta (GDD): Tim će izraditi detaljan dokument koji opisuje sve aspekte igre, uključujući mehanike igre, interakcije s likovima, narativne putanje i ciljeve projekta.
 
 **Faza Razvoja i Testiranja:**
@@ -44,7 +46,7 @@ Razvoj projekta je planiran kroz 4 faze izrade projekta: faza istraživanja i pl
 * Testiranje funkcionalnosti: Testirat će se funkcionalnosti igre kako bi identificirali bugove, greške ili nedostatke u implementaciji. Ovo uključuje testiranje dijaloga, interakcija s likovima i glatkoću gameplaya.
 
 **Faza Finalizacije:**
-* Poliranje: Tim će provesti posljednje prilagodbe i optimizacije kako bi osigurali glatko iskustvo igranja. To uključuje ispravke bugova, poboljšanje performansi i korekciju bilo kakvih nedostataka.
+* Poliranje: Tim će provesti posljednje prilagodbe i optimizacije kako bi osigurali glatko iskustvo igranja. To uključuje ispravke bugova, poboljšanje performansi, dorade na sučelju, te korekciju bilo kakvih nedostataka.
 
 * Dokumentacija i Objavljivanje: Nakon završetka igre, tim će izraditi dokumentaciju projekta koja će opisivati proces razvoja, upute za korisnike i ostale relevantne informacije. Konačno, igra će biti objavljena na GitHub-u kako bi bila dostupna javnosti.
 
