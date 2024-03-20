@@ -182,7 +182,7 @@ Uloge su podijeljene na voditelje, dizajneri, pisci, backend developeri, cogniti
 * Dizajneri: Luka Pošta, Jana Jambrešić, Dora Garafolić
 * Pisci: Sonja Kolarić, Ivan Simić
 * Backend developeri: Karlo Rosenthal, Frano Šimić
-* Cognitive agents developeri: Ivan Simić, Karlo Rosenthal, Mateo Zović
+* Cognitive agents developeri: Ivan Simić, Karlo Rosenthal, Mateo Zović, Dorijan Kos
 
 
 ## 4.2. Komunikacija i izvješćivanje
