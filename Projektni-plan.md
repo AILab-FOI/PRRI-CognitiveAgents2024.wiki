@@ -18,15 +18,44 @@ Ciljevi su definirani odvojeno za svaku fazu izrade kako bi se svaka faza detalj
 
 ### 2.1.1. Faza istraživanja i planiranja
 > Ova faza se sastoji od ciljeva koji su manje specifični i fokus je na izradi kvalitetnije infrastrukture za efikasniji rad u sljedećim fazama. Tu je pojava brainstorm-a češća nego u kasnijim i manje je usmjereno na detalje jer je glavni cilj tok ideja. Glavni ciljevi:
-*  
+* Odabrati temu, žanr i priču za igricu.
+* Odabrati alate koju su primjenjivi i dostupni svim članovima.
+* Definiranje opsega i postavljanje kvalitetnih ciljeva za preostale faze.
+* Izraditi detaljan plan i raspored izrade projekta.
+* Izraditi ključne dokumente za svaki odjel.
+* Definirati komunikaciju između odjela.
+* Završiti do planiranoga roka
 ### 2.1.2. Faza dizajna
-
+> Ciljevi faze dizajna su definirani i strogo određeni radi održavanja konzistentnosti očekivanja između odjela te radi efikasne izrade samoga projekta. Tu je više fokus na praćenju ključnih dokumenata i ciljeva određenih u prijašnjoj fazi. Faza dizajna je bitna jer još uvijek nudi prilagodbe ciljeva iako ima snažnu vodilju za izradu detaljnijih aspekta projekta. Glavni ciljevi:
+* Dizajniranje osnovnih elementa za koje je zadužen svaki odjel.
+* Planiranje korisničkog sučelja 
+* Izrada skica za levele, korisničko sučelja, likova, priče.
+* Planiranje i početak izrade funkcionalnosti igrice.
+* Završiti do planiranoga roka
 ### 2.1.3. Faza razvoja i testiranja
-
+> Ovo je prekretnica jer će tu projekt već biti na strogo usmjerenom planu za detaljniju izradu te je skoro pa ne moguće mijenjati postavljene planove. Ciljevi u fazi razvoja se više fokusiraju na izradi te je planiranje jedino ostalo za testiranje. Ovo je također faza gdje odjeli puno više komuniciraju i surađuju kako bi ostvarili postavljene planove izrade. Glavni ciljevi:
+* Razvijanje glavnih funkcionalnosti.
+* Izrada korisničkog sučelja, priče, likova i levela.
+* Završetak izrade funkcionalnosti igrice.
+* Implementiranje odnosno povezivanje dijelova projekta.
+* Integracija sadržaja za AI (govor, animacije, pozadina).
+* Izrada funkcionalnoga AI-a.
+* Priprema igrice za testiranje.
+* Završiti do planiranoga roka.
+> Nakon što su obavljeni prije navedeni ciljevi prelazi se na testiranje s glavnim ciljevima: 
+* Odrediti testere za igricu.
+* Pripremiti pitanja za testere.
+* Obaviti kompletno testiranja igrice i njenih funkcionalnosti.
+* Završiti do planiranoga roka.
 ### 2.1.4. Faza finalizacije
-
+> Ova faza je fokusirana više na prilagodbi igrice pomoću povratnih informacija prikupljenih u fazi testiranja te tako gotovo prestaje dodavanje novih funkcionalnosti. Ova faza je najbitnija jer se dorađuje sve do sada učinjeno kako bi cijeli projekt mogao biti kvalitetno doživljen. Također se priprema plan prezentiranja igrice. Glavni ciljevi: 
+* Prioritizirati povratne informacije. 
+* Podijeliti točnim odjelima točne planove za doradu.
+* Planirati prezentiranje gotovoga projekta.
+* Diskutirati o ishodima projekta.
+* Završiti do planiranoga roka.
 ## 2.2. Uvjeti prihvaćanja
-_Odredite kriterije za prihvaćanje projekta: Odredite kriterije za prihvaćanje projekta kao uspješnog - pod kojim uvjetima će se moći procjeniti da je projekt zadovoljio ciljeve? Ovo uključuje testiranje i procjenu softvera i dokumentacije prema zadanim kriterijima kako bi se osigurala kvaliteta i uspješnost projekta.)_
+_Odredite kriterije za prihvaćanje projekta: Odredite kriterije za prihvaćanje projekta kao uspješnog - pod kojim uvjetima će se moći procijeniti da je projekt zadovoljio ciljeve? Ovo uključuje testiranje i procjenu softvera i dokumentacije prema zadanim kriterijima kako bi se osigurala kvaliteta i uspješnost projekta.)_
 
 # 3. Radni paketi i terminski plan
 
