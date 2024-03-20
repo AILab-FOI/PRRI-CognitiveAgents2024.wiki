@@ -174,9 +174,9 @@ Uloge su podijeljene na voditelje, dizajneri, pisci, backend developeri, cogniti
 
 * Voditelji: Jakov Kadić, Sandra Sačarić
 * Dizajneri: Luka Pošta, Jana Jambrešić
-* Pisci: Sonja Kolarić
+* Pisci: Sonja Kolarić, Ivan Simić
 * Backend developeri:
-* Cognitive agents developeri:
+* Cognitive agents developeri: Ivan Simić
 
 
 ## 4.2. Komunikacija i izvješćivanje
