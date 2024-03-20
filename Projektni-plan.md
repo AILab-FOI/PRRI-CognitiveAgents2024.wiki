@@ -78,6 +78,8 @@ aktivnosti, na način da omogućuje praćenje stvarnog napretka u usporedbi s pl
 pomaže u pravovremenom prepoznavanju problema i prilagodbi plana. Na slijedećoj slici je
 prikazan vremenski raspored aktivnosti potrebne za izradu zadanog rješenja.
 
+![Gantogram](https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/126497323/e4f770d4-b97a-4ace-802b-a20d79714fc8)
+
 
 # 4. Odgovornosti
 
