@@ -86,6 +86,16 @@ prikazan vremenski raspored aktivnosti potrebne za izradu zadanog rješenja.
 ## 4.1. Podjela uloga
 _(Odredite podjelu uloga: Odredite tko će biti zadužen za svaki radni paket i koji su im zadaci i odgovornosti. Voditelj tima ima ključnu ulogu u koordiniranju i delegiranju zadataka. Voditelj tima treba redovito prezentirati napredak na projektu tijekom tjedne nastave laboratorijskih vježbi kako bi svi članovi tima bili ažurirani o napretku projekta i mogli pružiti svoje povratne informacije._
 
+Uloge su podijeljene na voditelje, dizajneri, pisci, backend developer-i, cognitive agents developer-i. Dizajneri su zaduženi za animaciju, izradu likova, level-a, pozadina, korisničkoga sučelja. Pisci su zaduženi za osmišljavanje priče te dijaloga. Backend developer-i su zaduženi za funkcionalnosti koje se odnose na korisnikovu stranu. Cognitive agents developer-i su zaduženi za funkcionalnosti koje se odnose na kognitivne agente.
+
+* Članovi po odjelima
+> Voditelji: Jakov Kadić
+> Dizajneri: 
+> Pisci: 
+> Backend developer-i: 
+> Cognitive agents developer-i:
+
+
 ## 4.2. Komunikacija i izvješćivanje
 _Planirajte komunikaciju: Planirajte komunikaciju unutar tima i s vanjskim dionicima. Potrebno je redovito ažurirati napredak projekta putem sastanaka tima, izvještaja o napretku odnosno prezentacija._
 
