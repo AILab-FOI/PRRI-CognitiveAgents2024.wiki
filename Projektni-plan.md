@@ -146,25 +146,9 @@ _(Odredite ključne radne pakete: Definirajte ključne radne pakete koji su potr
 
 _Odredite trajanje i prioritet: Odredite koliko dugo će trajati svaki radni paket i kojem je prioritetu potrebno dati najvišu pažnju. Primjerice, razvoj testne inačice može imati visok prioritet u početnim fazama projekta._
 
-## 3.2. Ganttov dijagram
-_Izradite Ganttov dijagram: Izradite Ganttov dijagram koji prikazuje raspored i trajanje svakog radnog paketa te kada će se radni paketi preklapati. Ukupno trajanje projekta je 15 tjedana. Ganttov dijagram pomoći će vam u planiranju i praćenju napretka projekta.)_
+Radni paketi su podijeljeni na pojedine odjele koji rade paralelno jedni s drugima. Također, može se istaknuti da su radni paketi ustvari podijeljeni prema ulogama članova u radu na projektu. Na priloženoj slici u poglavlju 3.2., osim zajedničkih aktivnosti označenih žutom bojom na gantogramu su vidljivi ciljevi tima dizajnera, pisaca, backend developera te AI, to jest, cognitive agents developera.
 
-Gantogram, poznat i kao Ganttov dijagram je vrsta vizualnog rasporeda koji se koristi u
-projekt menadžmentu. Gantogram je ustvari grafički prikaz vremenskog tijeka aktivnosti u
-projektu. Na vodoravnoj osi prikazano je vrijeme, dok su na okomitoj osi prikazane različite
-aktivnosti ili zadaci koji se moraju obaviti. Svaka aktivnost prikazana je trakom koja predstavlja
-njezino trajanje. Prikazuje se i međuovisnost između aktivnosti, odnosno redoslijed u kojem se
-trebaju izvršavati. Gantogram predstavlja odličan primjer za prikaz akcijskog plana jer omogućava
-vizualizaciju vremenskog tijeka, lakše planiranje i upravljanje resursima te kontrolu izvođenja
-aktivnosti, na način da omogućuje praćenje stvarnog napretka u usporedbi s planom, što
-pomaže u pravovremenom prepoznavanju problema i prilagodbi plana. Na slijedećoj slici je
-prikazan vremenski raspored aktivnosti potrebne za izradu zadanog rješenja.
-
-![Gantogram](https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/126497323/e4f770d4-b97a-4ace-802b-a20d79714fc8)
-
-Na gantogramu je vidljivo da pojedini odjeli rade paralelno jedni s drugima. Podijeljeno je prema ulogama u radu na projektu. Osim zajedničkih aktivnosti označenih žutom bojom na gantogramu su vidljivi ciljevi tima dizajnera, pisaca, backend developera te AI, to jest, cognitive agents developera.
-
-Osim zadataka pojedinačnih odijela, cijeli tim ima neke zajedničke zadatke koje će raditi paralelno sa zaduženjima unutar svog tima. To je primarno implementacija samog koda koja će se odnositi na developere. Osim toga iznimno je bitno pravovremeno ažurirati i dopunjavati dokumentaciju projekta te Game Design Documenta. Tokom cijelog projekta će se također pojedini elementi implementirati i testirati kako bi se greške pravovremeno otkrile i otklonile. U tome će iznimno pomoći izrada sustava za ažuriranje kako bi se i nakon završetka inicijalnog projekta dodavale neke nove opcije.  Na samom kraju ostaje samo objaviti projekt te za isti izraditi i održati prezentaciju.
+Osim zadataka pojedinačnih odijela, cijeli tim ima neke zajedničke zadatke koje će raditi paralelno sa zaduženjima unutar svog tima. To je primarno implementacija samog koda koja će se odnositi na developere. Osim toga iznimno je bitno pravovremeno ažurirati i dopunjavati dokumentaciju projekta te Game Design Documenta. Tokom cijelog projekta će se također pojedini elementi implementirati i testirati kako bi se greške pravovremeno otkrile i otklonile. U tome će iznimno pomoći izrada sustava za ažuriranje kako bi se i nakon završetka inicijalnog projekta dodavale neke nove opcije. Na samom kraju ostaje samo objaviti projekt te za isti izraditi i održati prezentaciju.
 
 Dizajnerima je cilj vizualno urediti cijeli projekt počevši od dizajniranja osnovnih grafičkih elemenata. Osim same izrade izgleda likova zaduženi su i za njihovo animiranje te kreaciju govora. Naravno osim toga je potrebno još dizajnirati izbornik igre te same scene unutar kojih će se likovi nalaziti.
 
@@ -174,6 +158,16 @@ Posao backenda je uspostava poslužitelja na kojem će igrica funkcionirati te o
 
 AI developeri imaju za zadatak prije svega izraditi kognitivne agente potrebne za radnju igrice. Zatim slijedi implementacija modela strojnog učenja. Jako bitan aspekt je pretvaranje govora u tekst kako bi agent prepoznao što korisnik traži od njega. Samim time je bitno i pretvaranje teksta u govor kako bi taj isti agent dao i povratni odgovor. Paralelno sa svime time dio tog tima bit će zadužen i za kreiranje baze pitanja i odgovora. 
 To su u kratko sada nabrojani i poredani zadatci pojedinog odijela tokom ovog projekta. Bitna je međusobna komunikacija određenih odijela radi lakšeg i bržeg napretka kroz projekt.
+
+
+
+## 3.2. Ganttov dijagram
+_Izradite Ganttov dijagram: Izradite Ganttov dijagram koji prikazuje raspored i trajanje svakog radnog paketa te kada će se radni paketi preklapati. Ukupno trajanje projekta je 15 tjedana. Ganttov dijagram pomoći će vam u planiranju i praćenju napretka projekta.)_
+
+Gantogram, poznat i kao Ganttov dijagram je vrsta vizualnog rasporeda koji se koristi u projekt menadžmentu. Gantogram je ustvari grafički prikaz vremenskog tijeka aktivnosti u projektu. Na vodoravnoj osi prikazano je vrijeme, dok su na okomitoj osi prikazane različite aktivnosti ili zadaci koji se moraju obaviti. Svaka aktivnost prikazana je trakom koja predstavlja njezino trajanje. Prikazuje se i međuovisnost između aktivnosti, odnosno redoslijed u kojem se trebaju izvršavati. Gantogram predstavlja odličan primjer za prikaz akcijskog plana jer omogućava vizualizaciju vremenskog tijeka, lakše planiranje i upravljanje resursima te kontrolu izvođenja aktivnosti, na način da omogućuje praćenje stvarnog napretka u usporedbi s planom, što pomaže u pravovremenom prepoznavanju problema i prilagodbi plana. Na slijedećoj slici je prikazan vremenski raspored aktivnosti potrebne za izradu zadanog rješenja.
+
+![Gantogram](https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/126497323/e4f770d4-b97a-4ace-802b-a20d79714fc8)
+
 
 # 4. Odgovornosti
 
@@ -187,7 +181,7 @@ Uloge su podijeljene na voditelje, dizajneri, pisci, backend developeri, cogniti
 * Voditelji: Jakov Kadić, Sandra Sačarić
 * Dizajneri: Luka Pošta, Jana Jambrešić, Dora Garafolić
 * Pisci: Sonja Kolarić, Ivan Simić
-* Backend developeri: Karlo Rosenthal
+* Backend developeri: Karlo Rosenthal, Frano Šimić
 * Cognitive agents developeri: Ivan Simić, Karlo Rosenthal, Mateo Zović
 
 
