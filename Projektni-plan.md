@@ -33,3 +33,25 @@ _Praćenje i izvješćivanje: Opišite kako ćete redovito pratiti napredak proj
 
 # 5. Rizici
 _(Identificirajte rizike: Identificirajte potencijalne rizike koji bi mogli utjecati na uspješnost projekta i razvijte kontingencijske planove kako biste ih smanjili ili eliminirali. Rizici mogu primjerice uključivati ​​probleme s vremenom, tehničke probleme ili nedostatak resursa.)_
+
+**Tehnički rizici**
+- _Implementacija kognitivnih agenata_: Postoji mogućnost da implementacija kognitivnih agenata koristeći Python Chatterbot ne bude efikasna ili da se pojave tehničke poteškoće u integraciji s grafičkim sučeljem.
+- _Stabilnost web aplikacije_: Razvoj web aplikacije za interakciju s kognitivnim agentima može biti izazovan, pogotovo u pogledu skalabilnosti i sigurnosti.
+
+**Vremenski rizici**
+- _Odgoda u izradi animacija_: Izrada kompleksnih animacija za likove može zahtijevati više vremena nego što je planirano, što može utjecati na ukupni raspored projekta.
+- _Kasniji početak implementacije_: Ako se projektni plan ne poštuje ili se pojave nepredviđene prepreke, može doći do kašnjenja u početku implementacije igre.
+
+**Rizici povezani s resursima**
+- _Nedostatak dostupnih besplatnih/open source asset-a_: Ovisimo o dostupnosti besplatnih ili open source asset-a za dizajn likova i grafičkog sučelja. Ako se ne pronađu prikladni asset-i, može doći do potrebe za dodatnim vremenom ili troškovima za stvaranje vlastitih.
+- _Ograničeni ljudski resursi_: Tim može naići na poteškoće u raspodjeli zadataka i ostvarenju planiranih ciljeva ako nedostaje članova tima ili ako neki članovi nisu u mogućnosti izvršiti svoje obveze.
+
+**Komunikacijski rizici**
+- _Nesporazumi u komunikaciji_: Loša komunikacija unutar tima ili s mentorom može rezultirati nedovoljnim razumijevanjem zadatih zahtjeva ili ciljeva projekta.
+- _Odsutnost voditelja grupe_: Ako voditelj grupe ne uspije redovito izvještavati o napretku ili ne uspije efikasno koordinirati rad tima, može doći do kašnjenja i nesporazuma.
+
+**Kontingencijski planovi:**
+- Organizirati redovite sastanke tima radi praćenja napretka i rješavanja eventualnih problema.
+- Praćenje vremenskog rasporeda i prilagodba plana ako se pojave kašnjenja.
+- Diversifikacija izvora za asset-e kako bi se osigurala dostupnost potrebnih resursa.
+- Jasan kanal komunikacije unutar tima i s mentorom kako bi se izbjegli nesporazumi.
