@@ -203,9 +203,13 @@ _(Identificirajte rizike: Identificirajte potencijalne rizike koji bi mogli utje
 - _Nesporazumi u komunikaciji_: Loša komunikacija unutar tima ili s mentorom može rezultirati nedovoljnim razumijevanjem zadatih zahtjeva ili ciljeva projekta.
 - _Odsutnost voditelja grupe_: Ako voditelj grupe ne uspije redovito izvještavati o napretku ili ne uspije efikasno koordinirati rad tima, može doći do kašnjenja i nesporazuma.
 
+## 5.5 Rizici vezani uz iskustvo korisnika
+- _Nezadovoljstvo korisnika s igrom_: Ukoliko kvaliteta finalne igre ne zadovoljava očekivanja korisnika, moguće je doći do loših recenzija i postepenog smanjivanje korištenja igre.
+
 ## 5.5. Kontingencijski planovi:
 - Organizirati redovite sastanke tima radi praćenja napretka i rješavanja eventualnih problema.
 - Osigurati vrijeme za istraživanje i testiranje različitih tehnologija za implementaciju kognitivnih agenata prije nego što se započne s glavnim razvojem.
 - Praćenje vremenskog rasporeda i prilagodba plana ako se pojave kašnjenja.
 - Diversifikacija izvora za asset-e kako bi se osigurala dostupnost potrebnih resursa.
 - Jasan kanal komunikacije unutar tima i s mentorom kako bi se izbjegli nesporazumi.
+- Redovita testiranja kako bi se osigurala kvaliteta igre.
