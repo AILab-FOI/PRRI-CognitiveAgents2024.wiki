@@ -167,7 +167,8 @@ _Izradite Ganttov dijagram: Izradite Ganttov dijagram koji prikazuje raspored i 
 
 Gantogram, poznat i kao Ganttov dijagram je vrsta vizualnog rasporeda koji se koristi u projekt menadžmentu. Gantogram je ustvari grafički prikaz vremenskog tijeka aktivnosti u projektu. Na vodoravnoj osi prikazano je vrijeme, dok su na okomitoj osi prikazane različite aktivnosti ili zadaci koji se moraju obaviti. Svaka aktivnost prikazana je trakom koja predstavlja njezino trajanje. Prikazuje se i međuovisnost između aktivnosti, odnosno redoslijed u kojem se trebaju izvršavati. Gantogram predstavlja odličan primjer za prikaz akcijskog plana jer omogućava vizualizaciju vremenskog tijeka, lakše planiranje i upravljanje resursima te kontrolu izvođenja aktivnosti, na način da omogućuje praćenje stvarnog napretka u usporedbi s planom, što pomaže u pravovremenom prepoznavanju problema i prilagodbi plana. Na slijedećoj slici je prikazan vremenski raspored aktivnosti potrebne za izradu zadanog rješenja.
 
-[![Gantogram](https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/126497323/e4f770d4-b97a-4ace-802b-a20d79714fc8)](https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/126497323/e4f770d4-b97a-4ace-802b-a20d79714fc8)
+[![Projektni plan - gantogram](https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/126497323/4220e4f9-19bc-4dc0-adee-6944551238d0)](https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/126497323/4220e4f9-19bc-4dc0-adee-6944551238d0)
+
 
 
 # 4. Odgovornosti
