@@ -1,10 +1,16 @@
 # Working title
 Betrayed Trust
+
+## Our team
+•	Management: Jakov Kadić, Sandra Sačarić<br>
+•	Design: Jana Jambrešić, Luka Pošta, Dora Garafolić, Dorijan Kos<br>
+•	Writing: Sonja Kolarić, Ivan Simić<br>
+•	AI: Karlo Rosenthal, Frano Šimić, Karmelo Mrvica<br>
+•	Backend: Frano Šimić, Karlo Rosenthal, Mateo Zović, Karmelo Mrvica<br>
   
 ## Elevator pitch
-We are developing a fantasy novel type game with AI elements in its core. AI will be used not as a gimmick instead as a clever platform for our dialog and gameplay to reach hights not yet seen in a student project. AI will be reactive and decide to become our enemy or stay as our friend depending on the treatment they receive from the player.
-## Concept
-### Overview
+We are developing a fantasy novel type game with AI elements in its core. AI will be used not as a gimmick but instead as a clever platform for our dialog and gameplay to reach hights not yet seen in a student project. The AI will be reactive and we'll get to decide to become our enemy or stay as our friend depending on the treatment they receive from the player.
+## Overview
 •	Genre: Fantasy, novel, strategy<br>
 •	Target audience:<br>
 –	Age: 15-30<br>
@@ -12,17 +18,21 @@ We are developing a fantasy novel type game with AI elements in its core. AI wil
 •	Monetization: No monetization, student project<br>
 •	Platforms & system requirements:<br>
 –	Web game
+## Concept
+The idea is to introduce the player into a fantasy setting, one where they are a part of the guild. They are to 
+determine who they can trust and who they should stick to, as one of the main characters is bound to betray them. 
+
+## Unique feature
+The project introduces an innovative visual novel that leverages advanced cognitive agent technologies to offer players a unique experience of an interactive fantasy adventure. The main unique functionality is presenting the player with opportunities to talk to a cognitive agent in real time - cognitive agent being a trained bot with given visuals and voice samples. The difference between a regular visual novel and this one would lie within how the user is supposed to interact with the character; usually, the person is given fixed, hard-coded dialog options and choices, whereas in this case the player can decide for themselves what to ask, and in which manner to pose the question. 
+
+
 ### Theme and setting
-Fantasy, guilds, warriors are things that are at the forefront of our game. That setting will only serve as a foundation for our intriguing characters that you will meet throughout your journey.
+Fantasy, guilds, and monsters are things that are at the forefront of our game. That setting will only serve as a foundation for our intriguing characters that you will meet throughout your journey. 
 Learn more about the Locations, Story, and Characters of the game.
-Project scope
-## Our team
-•	Management: Jakov Kadić, Sandra Sačarić<br>
-•	Design: Jana Jambrešić, Luka Pošta, Dora Garafolić, Dorijan Kos<br>
-•	Writing: Sonja Kolarić, Ivan Simić<br>
-•	AI: Karlo Rosenthal, Frano Šimić, Karmelo Mrvica<br>
-•	Backend: Frano Šimić, Karlo Rosenthal, Mateo Zović, Karmelo Mrvica<br>
+### Project scope
+
 ## Budget
+
 ## Spend Type	
 Planned Time	Use time efficiently to meet deadlines
 ## Timeline
