@@ -79,7 +79,7 @@ Project plan: <br> [Projektni plan](https://github.com/AILab-FOI/PRRI-CognitiveA
 
 # Glossary (terms dictionary)
 DODATI<br>
-Visual novel - <br>
-Game engine -<br>
-Cognitive agent - <br>
+Visual novel - a type of interactive fiction game that primarily focuses on narrative through text-based storytelling<br>
+Game engine - a software framework or platform used for the development and creation of video games<br>
+Cognitive agent - an artificial intelligence (AI) entity designed to simulate human-like cognitive processes<br>
 
