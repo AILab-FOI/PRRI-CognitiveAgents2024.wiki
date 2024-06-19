@@ -31,7 +31,7 @@ The project will deliver a game with several key features, including:<br>
 * Dynamic dialogues with cognitive agents that respond based on player interaction.<br>
 * A rich narrative with multiple possible endings, depending on the player's choices.<br>
 * A complete visual design that includes characters, backgrounds, and interface.<br>
-* Integration of multimedia elements such as video animations and voice content.<br>
+* Integration of multimedia elements such as video animations and voice content for higher level of immersion.<br>
 
 The main game mechanics include a branching story system that allows for different paths and endings, and a dialogue system with cognitive agents that allows players to freely ask questions and receive tailored responses.
 
