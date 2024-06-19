@@ -56,6 +56,9 @@ DODATI
 ## Budget
 The project has no financial budget as it is a student project but utilizes various tools for development and content customization.<br>
 
+## Risk Management
+The main risks included technical challenges with the implementation of cognitive agents and time constraints for completing all phases. The team had discussed strategies to mitigate these risks, including plans for alternative implementation methods where necessary. For instance, we struggled to implement the cognitive agents dynamically via javascript, so we ended up doing it using HTML.
+
 ## Timeline
 ![image](https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/127140838/d7f3a928-50a6-4235-a4ec-f371bb18237a)
 **Research and planning phase**<br>
@@ -63,7 +66,6 @@ The project has no financial budget as it is a student project but utilizes vari
 * Planned end date: 31/03/2024
 
 **Design**<br>
-
 * AI training, UI close to final version, story finished, video and sound content finished
 * Planned end date: 04/05/2024
 
