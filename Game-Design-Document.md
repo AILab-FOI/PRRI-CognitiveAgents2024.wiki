@@ -29,24 +29,40 @@ The project introduces an innovative visual novel that leverages advanced cognit
 ### Theme and setting
 Fantasy, guilds, and monsters are things that are at the forefront of our game. That setting will only serve as a foundation for our intriguing characters that you will meet throughout your journey. 
 Learn more about the Locations, Story, and Characters of the game.
-### Project scope
+# Project scope
 
 ## Budget
+None - student project<br>
 
-## Spend Type	
-Planned Time	Use time efficiently to meet deadlines
 ## Timeline
-**Faza Istraživanja i Planiranja**<br>
- 	Sketching UI, characters, story, background and setting up backend<br>
-**Faza Dizajna**<br>
- 	Ai training, UI close to final version, story finished<br>
-**Faza Razvoja i Testiranja**<br>
- 	Test compatiblity of all elements and connecting them<br>
+![image](https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/127140838/d7f3a928-50a6-4235-a4ec-f371bb18237a)
+**Faza istraživanja i planiranja**<br>
+* Sketching UI, characters, story, background and setting up backend
+* Planned end date: 31/03/2024
+
+**Faza dizajna**<br>
+
+* AI training, UI close to final version, story finished, video and sound content finished
+* Planned end date: 04/05/2024
+
+**Faza razvoja i testiranja**<br>
+
+* Test compatiblity of all elements and connecting them
+* Planned end date: 17/06/2024
+
 **Faza Finalizacije**<br>
- 	Making sure it works like intended and finalizing documentation<br>
+
+ * Making sure it works like intended and finalizing documentation
+ * Planned end date: 20/06/2024
+
 # Tools
 Game engine: Monogatari<br>
 Art: Glibatree (chatgpt), Getimg.ai<br>
 Audio and video: 11labs (audio), wondershare filmora (video), heygen (video), convertio (audio and video), vmake (video), canva (video)<br>
 Writing: arcweave<br><br>
+# References
+Skolaztika, [Link to assets pack](https://skolaztika.itch.io/fantasy-renpy-gui-template)<br>
+
+[Fylgjur](https://www.deviantart.com/cospigeon), [Link to assets pack](https://lunarmoonstudios.itch.io/antique-inspired-gui)<br>
+
 Project plan: <br> [Projektni plan](https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/wiki/Projektni-plan)
