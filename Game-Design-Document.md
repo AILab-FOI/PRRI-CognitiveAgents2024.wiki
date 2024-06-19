@@ -42,13 +42,18 @@ By accepting the mission, the player gets to meet two teammates: the mysterious 
 ## Visuals
 Rioth and Bizarr, the two main characters that were given visuals via AI generation. The team would have hand-drawn them and brought their designs to a higher level, however due to time limitations that was not possible. 
 
-<img src="https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/127140838/b4d4ce7c-2176-473e-a4f4-d12c93475fbe" alt="Image" height="300"/>
-<img src="https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/127140838/93d25490-1b4f-40b8-9bb9-bc59c6e1bcb1" alt="Image" height="300"/>
+<img src="https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/127140838/b4d4ce7c-2176-473e-a4f4-d12c93475fbe" alt="bizarr" height="300"/>
+<img src="https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/127140838/93d25490-1b4f-40b8-9bb9-bc59c6e1bcb1" alt="rioth" height="300"/>
 
 On the left you can see Bizarr, while on the right we have a preview of Rioth. Rioth wasn't initially thought out to look that way, in fact she was supposed to hold a much more fierce and dragon-like design, but due to limitations of our technology we couldn't achieve what we had in mind.
 
+Our user interface had used a resource pack but it was a challenge implementing it and bringing it to a level of perfection we sought after. Within our design team, one of our colleague almost single-handedly fixed all the little nick-nacks regarding our UI and, aside from the base user interface, she did everything regarding the main menus, dialog boxes, and so on. 
+
+<img src="https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/127140838/7379c0e1-0ef9-4541-a79f-98f655c0a54a" alt="UI" width="500"/><br>
+<img src="https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/127140838/a72b7455-05f4-4f64-a4fb-a3ae934e863b" alt="UI" width="500"/>
+
 ## Multimedia content
-We've made animations that support the characters you previously saw. A preview of this feature is available on our trailer, where you can also see our valuable colleague showcasing the speech recognition mechanic: [Link!](https://youtu.be/IMZfQXTAoNc)
+We've made animations that support the characters you previously saw. A preview of this feature is available on our trailer, where you can also see our valuable colleague (who had made the video all by himself) showcasing the speech recognition mechanic: [Link!](https://youtu.be/IMZfQXTAoNc)
 
 # Project scope
 In this section of the GDD we will go over our project budget, a timeline graph meant to visualize multiple phases, their respective deadlines, as well as the tools needed to complete each feature and reach our goals.
