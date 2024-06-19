@@ -70,7 +70,7 @@ Game engine: Monogatari<br>
 Art: Glibatree (chatgpt), Getimg.ai<br>
 Audio and video: 11labs (audio), wondershare filmora (video), heygen (video), convertio (audio and video), vmake (video), canva (video)<br>
 Writing: arcweave<br><br>
-## References
+## References and used resources
 Skolaztika, [Link to assets pack](https://skolaztika.itch.io/fantasy-renpy-gui-template)<br>
 
 [Fylgjur](https://www.deviantart.com/cospigeon), [Link to assets pack](https://lunarmoonstudios.itch.io/antique-inspired-gui)<br>
@@ -78,7 +78,8 @@ Skolaztika, [Link to assets pack](https://skolaztika.itch.io/fantasy-renpy-gui-t
 Project plan: <br> [Projektni plan](https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/wiki/Projektni-plan)
 
 # Glossary (terms dictionary)
-Visual novel -
-Game engine -
-Cognitive agent - 
+DODATI<br>
+Visual novel - <br>
+Game engine -<br>
+Cognitive agent - <br>
 
