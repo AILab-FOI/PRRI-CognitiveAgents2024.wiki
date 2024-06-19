@@ -61,12 +61,12 @@ None - student project<br>
  * Making sure it works like intended and finalizing documentation
  * Planned end date: 20/06/2024
 
-# Tools
+## Tools
 Game engine: Monogatari<br>
 Art: Glibatree (chatgpt), Getimg.ai<br>
 Audio and video: 11labs (audio), wondershare filmora (video), heygen (video), convertio (audio and video), vmake (video), canva (video)<br>
 Writing: arcweave<br><br>
-# References
+## References
 Skolaztika, [Link to assets pack](https://skolaztika.itch.io/fantasy-renpy-gui-template)<br>
 
 [Fylgjur](https://www.deviantart.com/cospigeon), [Link to assets pack](https://lunarmoonstudios.itch.io/antique-inspired-gui)<br>
