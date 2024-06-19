@@ -5,8 +5,7 @@
 •	Management: Jakov Kadić, Sandra Sačarić<br>
 •	Design: Jana Jambrešić, Luka Pošta, Dora Garafolić, Dorijan Kos<br>
 •	Writing: Sonja Kolarić, Ivan Simić<br>
-•	AI: Karlo Rosenthal, Frano Šimić, Karmelo Mrvica<br>
-•	Backend: Frano Šimić, Karlo Rosenthal, Mateo Zović, Karmelo Mrvica<br>
+•	Backend and AI: Frano Šimić, Karlo Rosenthal, Mateo Zović, Karmelo Mrvica<br>
   
 # Elevator pitch
 We are developing a fantasy novel type game with AI elements in its core. AI will be used not as a gimmick but instead as a clever platform for our dialog and gameplay to reach hights not yet seen in a student project. The AI will be reactive and we'll get to decide to become our enemy or stay as our friend depending on the treatment they receive from the player.
@@ -16,6 +15,7 @@ We are developing a fantasy novel type game with AI elements in its core. AI wil
 –	Age: 15-30<br>
 –	Gender: Male/Female<br>
 •	Monetization: No monetization, student project<br>
+•	Game engine: Monogatari<br>
 •	Platforms & system requirements:<br>
 –	Web game
 ## Concept
