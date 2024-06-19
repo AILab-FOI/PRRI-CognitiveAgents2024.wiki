@@ -26,16 +26,20 @@ determine who they can trust and who they should stick to, as one of the main ch
 The project introduces an innovative visual novel that leverages advanced cognitive agent technologies to offer players a unique experience of an interactive fantasy adventure. The main unique functionality is presenting the player with opportunities to talk to a cognitive agent in real time - cognitive agent being a trained bot with given visuals and voice samples. The difference between a regular visual novel and this one would lie within the way that the user is supposed to interact with the character; usually, the person is given fixed, hard-coded dialog options and choices, whereas in this case the player can decide for themselves what to ask, and in which manner to pose the question. 
 
 ## Game mechanics
+DODATI
 
 ## Theme and setting
 Fantasy, guilds, and monsters are things that are at the forefront of our game. That setting will only serve as a foundation for our intriguing characters that you will meet throughout your journey. <br>
-NADODATI<br>
+DODATI<br>
 
 ## Visuals
+DODATI
 
 ## Multimedia content
+DODATI
 
 # Project scope
+DODATI
 
 ## Budget
 None - student project<br>
