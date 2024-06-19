@@ -51,16 +51,17 @@ On the left you can see Bizarr, while on the right we have a preview of Rioth. R
 We've made animations that support the characters you previously saw. A preview of this feature is available on our trailer, where you can also see our valuable colleague showcasing the speech recognition mechanic: [Link!](https://youtu.be/IMZfQXTAoNc)
 
 # Project scope
-DODATI
+In this section of the GDD we will go over our project budget, a timeline graph meant to visualize multiple phases, their respective deadlines, as well as the tools needed to complete each feature and reach our goals.
 
 ## Budget
 The project has no financial budget as it is a student project but utilizes various tools for development and content customization.<br>
 
+## Timeline
+![image](https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/127140838/d7f3a928-50a6-4235-a4ec-f371bb18237a)
+
 ## Risk Management
 The main risks included technical challenges with the implementation of cognitive agents and time constraints for completing all phases. The team had discussed strategies to mitigate these risks, including plans for alternative implementation methods where necessary. For instance, we struggled to implement the cognitive agents dynamically via javascript, so we ended up doing it using HTML.
 
-## Timeline
-![image](https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/assets/127140838/d7f3a928-50a6-4235-a4ec-f371bb18237a)
 **Research and planning phase**<br>
 * Sketching UI, characters, story, background and setting up backend
 * Planned end date: 31/03/2024
