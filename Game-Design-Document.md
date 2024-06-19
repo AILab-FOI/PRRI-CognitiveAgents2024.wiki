@@ -1,5 +1,5 @@
 # Working title
-Betrayed Trust
+**Betrayed Trust**
 
 ## Our team
 •	Management: Jakov Kadić, Sandra Sačarić<br>
@@ -8,7 +8,7 @@ Betrayed Trust
 •	AI: Karlo Rosenthal, Frano Šimić, Karmelo Mrvica<br>
 •	Backend: Frano Šimić, Karlo Rosenthal, Mateo Zović, Karmelo Mrvica<br>
   
-## Elevator pitch
+# Elevator pitch
 We are developing a fantasy novel type game with AI elements in its core. AI will be used not as a gimmick but instead as a clever platform for our dialog and gameplay to reach hights not yet seen in a student project. The AI will be reactive and we'll get to decide to become our enemy or stay as our friend depending on the treatment they receive from the player.
 ## Overview
 •	Genre: Fantasy, novel, strategy<br>
@@ -25,10 +25,16 @@ determine who they can trust and who they should stick to, as one of the main ch
 ## Unique feature
 The project introduces an innovative visual novel that leverages advanced cognitive agent technologies to offer players a unique experience of an interactive fantasy adventure. The main unique functionality is presenting the player with opportunities to talk to a cognitive agent in real time - cognitive agent being a trained bot with given visuals and voice samples. The difference between a regular visual novel and this one would lie within how the user is supposed to interact with the character; usually, the person is given fixed, hard-coded dialog options and choices, whereas in this case the player can decide for themselves what to ask, and in which manner to pose the question. 
 
+## Game mechanics
 
-### Theme and setting
-Fantasy, guilds, and monsters are things that are at the forefront of our game. That setting will only serve as a foundation for our intriguing characters that you will meet throughout your journey. 
-Learn more about the Locations, Story, and Characters of the game.
+## Theme and setting
+Fantasy, guilds, and monsters are things that are at the forefront of our game. That setting will only serve as a foundation for our intriguing characters that you will meet throughout your journey. <br>
+NADODATI<br>
+
+## Visuals
+
+
+
 # Project scope
 
 ## Budget
@@ -66,3 +72,9 @@ Skolaztika, [Link to assets pack](https://skolaztika.itch.io/fantasy-renpy-gui-t
 [Fylgjur](https://www.deviantart.com/cospigeon), [Link to assets pack](https://lunarmoonstudios.itch.io/antique-inspired-gui)<br>
 
 Project plan: <br> [Projektni plan](https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/wiki/Projektni-plan)
+
+## Glossary (terms dictionary)
+Visual novel -
+Game engine -
+Cognitive agent - 
+
