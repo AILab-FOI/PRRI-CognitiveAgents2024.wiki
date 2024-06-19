@@ -73,7 +73,7 @@ Skolaztika, [Link to assets pack](https://skolaztika.itch.io/fantasy-renpy-gui-t
 
 Project plan: <br> [Projektni plan](https://github.com/AILab-FOI/PRRI-CognitiveAgents2024/wiki/Projektni-plan)
 
-## Glossary (terms dictionary)
+# Glossary (terms dictionary)
 Visual novel -
 Game engine -
 Cognitive agent - 
